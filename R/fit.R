@@ -1,6 +1,5 @@
 library(ggplot2)
-source("data/data.R")
-data = data.frame(x = x, y = y)
+data = read.csv("./data/data.csv", header = TRUE)
 
 plot_fit = ggplot(data = data, mapping = aes(x = x, y = y)) + 
   geom_point() +
